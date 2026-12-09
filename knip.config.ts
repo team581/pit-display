@@ -1,6 +1,8 @@
 import type { KnipConfig } from 'knip';
 
 const config: KnipConfig = {
+	// Read by the cf CLI, which knip has no plugin for.
+	entry: ['cloudflare.config.ts'],
 	ignore: [
 		// Referenced by Storybook through its viteConfigPath string.
 		'.storybook/vite.config.ts',

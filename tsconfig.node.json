@@ -20,5 +20,5 @@
 		"erasableSyntaxOnly": true,
 		"noFallthroughCasesInSwitch": true
 	},
-	"include": ["vite.config.ts", ".storybook", "scripts"]
+	"include": ["vite.config.ts", "cloudflare.config.ts", ".storybook", "scripts"]
 }

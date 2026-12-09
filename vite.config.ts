@@ -89,13 +89,13 @@ export default defineConfig(({ command, mode }) => {
 
 	return {
 		fmt: {
-			ignorePatterns: ['.wrangler/**', 'convex/_generated/**', 'src/frc-nexus/generated/**', 'src/routeTree.gen.ts'],
+			ignorePatterns: ['.cloudflare/**', 'convex/_generated/**', 'src/frc-nexus/generated/**', 'src/routeTree.gen.ts'],
 			printWidth: 120,
 			singleQuote: true,
 			useTabs: true,
 		},
 		lint: {
-			ignorePatterns: ['.wrangler/**', 'convex/_generated/**', 'src/frc-nexus/generated/**', 'src/routeTree.gen.ts'],
+			ignorePatterns: ['.cloudflare/**', 'convex/_generated/**', 'src/frc-nexus/generated/**', 'src/routeTree.gen.ts'],
 			plugins: ['react', 'typescript', 'oxc'],
 			rules: {
 				'react/rules-of-hooks': 'error',

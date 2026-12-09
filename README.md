@@ -56,8 +56,8 @@ Publish the frontend to [pit.frc581.com](https://pit.frc581.com):
 vp run deploy
 ```
 
-Wrangler must be authenticated to the Team 581 Cloudflare account. The command deploys the prerendered `pit-display`
-site and attaches the custom domain.
+The `cf` CLI must be authenticated to the Team 581 Cloudflare account (`vp exec cf auth login`). The command deploys
+the prerendered `pit-display` site and attaches the custom domain.
 
 ## Install on iPad
 

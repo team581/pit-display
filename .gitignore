@@ -12,7 +12,7 @@ dist
 dist-ssr
 storybook-static
 .vitest
-.wrangler
+.cloudflare
 *.local
 
 # Editor directories and files
