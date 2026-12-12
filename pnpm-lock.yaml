@@ -249,8 +249,8 @@ importers:
         specifier: ^1.0.5
         version: 1.0.9
       torph:
-        specifier: 0.1.4
-        version: 0.1.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 0.2.0
+        version: 0.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       zod:
         specifier: 4.6.7
         version: 4.6.7
@@ -4888,8 +4888,8 @@ packages:
   to-data-view@1.1.0:
     resolution: {integrity: sha512-1eAdufMg6mwgmlojAx3QeMnzB/BTVp7Tbndi3U7ftcT2zCZadjxkkmLmd97zmaxWi+sgGcgWrokmpEoy0Dn0vQ==}
 
-  torph@0.1.4:
-    resolution: {integrity: sha512-pZ/+7Ta42yjB+XmHrWQCsWvt+mii8J2OgzlJSA/vvxlQcTPdWaiZ8GeFlA+C82jM7mC6fJwNrK/LgIhs0h9Y/Q==}
+  torph@0.2.0:
+    resolution: {integrity: sha512-SrSo3Af8U2RlrO9JXxWyYqGIDQshBTtRH6oeLI33HvUW24fNkEI5vnGvVPDkY2nJtL7noSA7P9G+n4mXrr18lQ==}
     peerDependencies:
       react: '>=18'
       react-dom: '>=18'
@@ -9608,7 +9608,7 @@ snapshots:
 
   to-data-view@1.1.0: {}
 
-  torph@0.1.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  torph@0.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
