@@ -208,7 +208,7 @@ importers:
         version: 5.3.2
       '@hono/zod-openapi':
         specifier: 1.6.5
-        version: 1.6.5(hono@5.0.3)(zod@4.6.7)
+        version: 1.6.5(hono@5.0.5)(zod@4.6.7)
       '@stylexjs/stylex':
         specifier: 0.19.2
         version: 0.19.2
@@ -229,13 +229,13 @@ importers:
         version: 1.52.0(react@19.3.1)
       convex-helpers:
         specifier: 0.1.140
-        version: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.6)(react@19.3.1)(typescript@7.1.2)(zod@4.6.7)
+        version: 0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.5)(prettier@3.9.6)(react@19.3.1)(typescript@7.1.2)(zod@4.6.7)
       fetch-extras:
         specifier: 3.2.1
         version: 3.2.1
       hono:
-        specifier: 5.0.3
-        version: 5.0.3
+        specifier: 5.0.5
+        version: 5.0.5
       lucide-react:
         specifier: ^1.45.0
         version: 1.94.0(@types/react@19.3.4)(react@19.3.1)
@@ -3823,8 +3823,8 @@ packages:
     resolution: {integrity: sha512-T2UbfbBEF32wiepXIsMlTW9+dDYC6wMh/t/vYA4tuOMKqWz/n3vr1NFSxQiyP+zk2mXsoMA/i/7qV6LKut1t1A==}
     engines: {node: '>= 0.4'}
 
-  hono@5.0.3:
-    resolution: {integrity: sha512-2xMH6gh8+aX9cAOtx+IflNZIwEHP5tvs7ENACWW07kyAIAdSqKl3XkfcTvZLfIgmAuPvhOSVcCW6toMOMpHANw==}
+  hono@5.0.5:
+    resolution: {integrity: sha512-mvf36xYOsOlniL5LK7y1wyFKoF3YjoMDn82/IXNgTsYy9XXkpgr3/sfasrgo+ezNMwFjdS9uTOIjiHvtSztumw==}
     engines: {node: '>=22.12.0'}
 
   ico-endec@0.1.6:
@@ -6026,17 +6026,17 @@ snapshots:
 
   '@hey-api/types@0.1.4': {}
 
-  '@hono/zod-openapi@1.6.5(hono@5.0.3)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.5(hono@5.0.5)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(zod@4.6.7)
-      '@hono/zod-validator': 0.9.2(hono@5.0.3)(zod@4.6.7)
-      hono: 5.0.3
+      '@hono/zod-validator': 0.9.2(hono@5.0.5)(zod@4.6.7)
+      hono: 5.0.5
       openapi3-ts: 4.6.1
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.2(hono@5.0.3)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.2(hono@5.0.5)(zod@4.6.7)':
     dependencies:
-      hono: 5.0.3
+      hono: 5.0.5
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -7616,12 +7616,12 @@ snapshots:
 
   convert-source-map@2.0.0: {}
 
-  convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.3)(prettier@3.9.6)(react@19.3.1)(typescript@7.1.2)(zod@4.6.7):
+  convex-helpers@0.1.140(@standard-schema/spec@1.1.0)(convex@1.52.0(react@19.3.1))(hono@5.0.5)(prettier@3.9.6)(react@19.3.1)(typescript@7.1.2)(zod@4.6.7):
     dependencies:
       convex: 1.52.0(react@19.3.1)
     optionalDependencies:
       '@standard-schema/spec': 1.1.0
-      hono: 5.0.3
+      hono: 5.0.5
       prettier: 3.9.6
       react: 19.3.1
       typescript: 7.1.2
@@ -8063,7 +8063,7 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono@5.0.3: {}
+  hono@5.0.5: {}
 
   ico-endec@0.1.6: {}
 
