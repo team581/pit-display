@@ -201,11 +201,11 @@ importers:
         specifier: ^0.1.0
         version: 0.1.0(@tanstack/react-query@5.109.0(@types/react@19.3.4)(react@19.3.1))(convex@1.52.0(react@19.3.1))
       '@fontsource-variable/ibm-plex-sans':
-        specifier: 5.3.1
-        version: 5.3.1
+        specifier: 6.0.2
+        version: 6.0.2
       '@fontsource-variable/source-sans-3':
-        specifier: 5.3.2
-        version: 5.3.2
+        specifier: 6.0.2
+        version: 6.0.2
       '@hono/zod-openapi':
         specifier: 1.8.0
         version: 1.8.0(hono@5.0.7)(zod@4.6.7)
@@ -1245,11 +1245,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/ibm-plex-sans@5.3.1':
-    resolution: {integrity: sha512-q1+RXYULMId4Bi579nef8g5v1frmpfniMguOQrVzENha/xDrXlwP2WNl6hkZuNm0lLfHKHIaxVpZX85TKnaoyw==}
+  '@fontsource-variable/ibm-plex-sans@6.0.2':
+    resolution: {integrity: sha512-wfWqqQ5O27vEkAUZedy5Nt50RHG07lzC+kM9fKwfjx+CUNEYEfiVmg1/2yFMyRod/EHsZnRn2RFqhFV7qvFgdw==}
 
-  '@fontsource-variable/source-sans-3@5.3.2':
-    resolution: {integrity: sha512-G1t3yt64PlbNXspYNxXe3chh/cv6K1gTOmV36MCaDkmfTyNOaUB7Aqhs/ceUlOxIDvn1rOpwV2eViE/ke+F+Gw==}
+  '@fontsource-variable/source-sans-3@6.0.2':
+    resolution: {integrity: sha512-iDXBu4BtdOomzBoLqimF4Ihf5QSzYmwzLnMpaWSjwecH1WQbNrBhx8C9WsKsYo0Sbv5OMqqcIimmnebTbtf7Cw==}
 
   '@hey-api/codegen-core@0.9.1':
     resolution: {integrity: sha512-s97jL1dgTMuiMHv2BZ1X4Tgd99Mf9GOvGdNqNcGwIMmnR+PgYNoraj4Zvp134MKsNCap/m7k0r0vKKnl56pj4w==}
@@ -5967,9 +5967,9 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/ibm-plex-sans@5.3.1': {}
+  '@fontsource-variable/ibm-plex-sans@6.0.2': {}
 
-  '@fontsource-variable/source-sans-3@5.3.2': {}
+  '@fontsource-variable/source-sans-3@6.0.2': {}
 
   '@hey-api/codegen-core@0.9.1':
     dependencies:
